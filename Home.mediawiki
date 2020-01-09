@@ -12,7 +12,7 @@ __TOC__
 
 == Journal Entries ==
 
-* [[c-fern_DockerJournalEntry|Journal Entry 1]] - Installing Docker
+* [[Docker|Journal Entry 1]] - Installing Docker
 
 == Insights ==
 
