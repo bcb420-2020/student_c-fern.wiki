@@ -1,1 +1,48 @@
-lorem ipsum
+<!-- HTML comments will not be rendered by the wiki. -->
+
+<div class="b1">
+Setting up Docker
+</div>
+
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+<!-- BEGIN sample entry -->
+
+== Docker Setup ==
+
+;Objective
+: Install Docker on Windows. Create image and container from  '''BCB420'''  Dockerfile
+
+<div class="time-estimate">
+:: Time estimated: 4 h
+:: Time taken 4 h
+:: Date started: 2020-01-09
+:: Date completed: 2020-01-10
+</div>
+
+===Progress===
+* Installed Docker
+
+=== Conclusion and outlook===
+
+{{Vspace}}
+
+----
+
+<!-- Footnotes -->
+==Notes and References==
+<references />
+
+{{Vspace}}
+
+<!-- Category and Footer -->
+
+----
+
+{{CC-BY}}
+
+<!-- END -->
