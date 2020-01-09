@@ -1,0 +1,18 @@
+<div class="b1">
+Chris' Wiki
+</div>
+
+__TOC__
+
+== My info ==
+
+* '''Name''': Chris Fernandez
+* '''Github Handle''': c-fern
+* '''Link to course Repo''': [[Chris' Course Repo|https://github.com/bcb420-2020/student_c-fern|]]
+
+== Journal Entries ==
+
+* [[c-fern_DockerJournalEntry|Journal Entry 1]] - Installing Docker
+
+== Insights ==
+
