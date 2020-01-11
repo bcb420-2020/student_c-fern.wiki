@@ -18,14 +18,31 @@ __TOC__
 : Install Docker on Windows. Create image and container from  '''BCB420'''  Dockerfile
 
 <div class="time-estimate">
-:: Time estimated: 4 h
+:: Time estimated: 4 h 
 :: Time taken 4 h
 :: Date started: 2020-01-09
 :: Date completed: 2020-01-10
 </div>
 
 ===Progress===
-* Installed Docker
+* Installed Docker on ubuntu
+* cloned Dockerfile from BCB420 repo
+::<code>
+ git clone https://github.com/bcb420-2020/General_Course_Info.git
+</code>
+* Built image
+::<code>
+cd General_Course_Info/
+</code>
+::<code>
+docker build .
+</code>
+* verified image
+::<code>
+docker images
+</code>
+ <nowiki>REPOSITORY                   TAG                 IMAGE ID            CREATED             SIZE
+ <nowiki>bioconductor/release_core2   R3.6.0_Bioc3.9      e5eb471161f4        8 months ago        2.16GB</nowiki>
 
 === Conclusion and outlook===
 
